@@ -3,6 +3,8 @@ IMAGE=opinionated-debian-installer-trixie-gnome-20251206a
 sudo truncate -s 6144M /var/lib/libvirt/images/usb1.img
 (cd internal-tools/virsh && ./build.sh)
 # edit frontend/src/App.vue
+# check latest go version in https://go.dev/dl/
+# edit backend/go.mod; .github/workflows/build.yml
 internal-tools/build-compiled-components.sh
 internal-tools/upload.sh
 ssh odin
