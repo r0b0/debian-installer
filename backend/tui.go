@@ -2,7 +2,7 @@ package main
 
 /*
 Opinionated Debian Installer
-Copyright (C) 2022-2025 Robert T.
+Copyright (C) 2022-2027 Robert T.
 
 This program is free software: you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by
@@ -20,11 +20,12 @@ along with this program.  If not, see <https://www.gnu.org/licenses/>.
 
 import (
 	"fmt"
-	"github.com/gdamore/tcell/v2"
-	"github.com/rivo/tview"
 	"io"
 	"net/url"
 	"strconv"
+
+	"github.com/gdamore/tcell/v2"
+	"github.com/rivo/tview"
 )
 
 func LOG(l io.Writer, format string, args ...any) {

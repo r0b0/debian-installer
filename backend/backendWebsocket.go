@@ -2,7 +2,7 @@ package main
 
 /*
 Opinionated Debian Installer
-Copyright (C) 2022-2025 Robert T.
+Copyright (C) 2022-2027 Robert T.
 
 This program is free software: you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by
@@ -19,9 +19,10 @@ along with this program.  If not, see <https://www.gnu.org/licenses/>.
 */
 
 import (
+	"log/slog"
+
 	"github.com/google/uuid"
 	"golang.org/x/net/websocket"
-	"log/slog"
 )
 
 func (c *BackendContext) GetProcessOutput(ws *websocket.Conn) {

@@ -1,7 +1,7 @@
 # Opinionated Debian Installer
 
 This tool can be used to create a modern installation of Debian. 
-Our opinions of what a modern installation of Debian should look like in 2026 are:
+Our opinions of what a modern installation of Debian should look like in 2027 are:
 
  - Debian 13 (Trixie)
  - Backports and non-free enabled

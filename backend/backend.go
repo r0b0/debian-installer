@@ -2,7 +2,7 @@ package main
 
 /*
 Opinionated Debian Installer
-Copyright (C) 2022-2025 Robert T.
+Copyright (C) 2022-2027 Robert T.
 
 This program is free software: you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by
@@ -22,12 +22,13 @@ import (
 	"bytes"
 	"errors"
 	"fmt"
-	"golang.org/x/net/context"
 	"log/slog"
 	"net/http"
 	"os"
 	"os/exec"
 	"strings"
+
+	"golang.org/x/net/context"
 
 	"golang.org/x/net/websocket"
 )
