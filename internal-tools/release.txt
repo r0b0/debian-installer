@@ -72,3 +72,6 @@ python3 internal-tools/rss.py
 rclone copy feed.xml oracle_oci:public
 # git commit and push
 # post to mastodon https://mas.to/@r0b0
+New server version of Opinionated Debian Installer - the alternative #debian installer for laptops and workstation PCs.
+Now with debian 13.8 and backport kernel 7.3.11
+https://github.com/r0b0/debian-installer
